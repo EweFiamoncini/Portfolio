@@ -1657,6 +1657,10 @@ footer strong:hover {
   cursor: progress;
 }
 
+.form-captcha {
+  min-height: 78px;
+}
+
 .form-status:empty {
   display: none;
 }

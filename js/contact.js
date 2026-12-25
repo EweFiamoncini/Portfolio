@@ -3,6 +3,12 @@ import { currentLanguage, initLanguage } from './i18n.js';
 import { initTheme } from './theme.js';
 import { initScroll } from './scroll.js';
 import { translations } from './translations.js';
+import {
+  getCaptchaToken,
+  initCaptcha,
+  isCaptchaReady,
+  resetCaptcha,
+} from './captcha.js';
 
 const form = document.getElementById('contact-form');
 const submitButton = form.querySelector('button[type="submit"]');
@@ -14,9 +20,9 @@ function setText(element, key) {
   element.innerHTML = translations[currentLanguage][key];
 }
 
-function setStatus(type) {
+function setStatus(type, key = `contact-${type}`) {
   status.className = `form-status ${type}`;
-  setText(status, `contact-${type}`);
+  setText(status, key);
 }
 
 function clearStatus() {
@@ -28,6 +34,16 @@ function clearStatus() {
 async function handleSubmit(event) {
   event.preventDefault();
   clearStatus();
+
+  if (!isCaptchaReady()) {
+    setStatus('error', 'contact-captcha-unavailable');
+    return;
+  }
+  if (!getCaptchaToken()) {
+    setStatus('error', 'contact-captcha');
+    return;
+  }
+
   submitButton.disabled = true;
   setText(submitButton, 'contact-sending');
 
@@ -46,6 +62,8 @@ async function handleSubmit(event) {
     console.error('Falha ao enviar o formulário:', error);
     setStatus('error');
   } finally {
+    // Cada token do captcha só vale para um envio
+    resetCaptcha();
     submitButton.disabled = false;
     setText(submitButton, 'contact-send');
   }
@@ -55,4 +73,5 @@ initMenu();
 initTheme();
 initScroll();
 initLanguage();
+initCaptcha();
 form.addEventListener('submit', handleSubmit);

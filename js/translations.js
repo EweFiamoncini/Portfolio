@@ -18,6 +18,9 @@ export const translations = {
     'contact-success': 'Message sent! I will get back to you soon.',
     'contact-error':
       'Your message could not be sent. Please try again or reach me on <a href="https://www.linkedin.com/in/ewertonfiamoncini/" target="_blank" rel="noopener noreferrer">LinkedIn</a>.',
+    'contact-captcha': 'Please complete the captcha before sending.',
+    'contact-captcha-unavailable':
+      'The captcha did not load. Check your connection or ad blocker and reload the page, or reach me on <a href="https://www.linkedin.com/in/ewertonfiamoncini/" target="_blank" rel="noopener noreferrer">LinkedIn</a>.',
     'contact-back': 'Back to portfolio',
     'about-title': 'About Me',
     'about-text':
@@ -53,6 +56,9 @@ export const translations = {
     'contact-success': 'Mensagem enviada! Em breve entro em contato.',
     'contact-error':
       'Não foi possível enviar sua mensagem. Tente novamente ou fale comigo pelo <a href="https://www.linkedin.com/in/ewertonfiamoncini/" target="_blank" rel="noopener noreferrer">LinkedIn</a>.',
+    'contact-captcha': 'Complete o captcha antes de enviar.',
+    'contact-captcha-unavailable':
+      'O captcha não carregou. Verifique sua conexão ou bloqueador de anúncios e recarregue a página, ou fale comigo pelo <a href="https://www.linkedin.com/in/ewertonfiamoncini/" target="_blank" rel="noopener noreferrer">LinkedIn</a>.',
     'contact-back': 'Voltar ao portfólio',
     'about-title': 'Sobre Mim',
     'about-text':
@@ -88,6 +94,9 @@ export const translations = {
     'contact-success': '¡Mensaje enviado! Te responderé pronto.',
     'contact-error':
       'No se pudo enviar tu mensaje. Inténtalo de nuevo o escríbeme por <a href="https://www.linkedin.com/in/ewertonfiamoncini/" target="_blank" rel="noopener noreferrer">LinkedIn</a>.',
+    'contact-captcha': 'Completa el captcha antes de enviar.',
+    'contact-captcha-unavailable':
+      'El captcha no se cargó. Revisa tu conexión o bloqueador de anuncios y recarga la página, o escríbeme por <a href="https://www.linkedin.com/in/ewertonfiamoncini/" target="_blank" rel="noopener noreferrer">LinkedIn</a>.',
     'contact-back': 'Volver al portafolio',
     'about-title': 'Sobre Mí',
     'about-text':
