@@ -1,9 +1,11 @@
-const CACHE = "ewerton-portfolio-v1";
+const CACHE = "ewerton-portfolio-v2";
 const ASSETS = [
   "./",
   "index.html",
+  "contato.html",
   "css/main.css",
   "js/main.js",
+  "js/contact.js",
   "css/img/perfil.png",
   "css/img/favicon.ico",
   "css/img/icons/icon-192.png",

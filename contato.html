@@ -1,0 +1,253 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, viewport-fit=cover"
+    />
+
+    <title>Contato | Ewerton Fiamoncini</title>
+    <meta
+      name="description"
+      content="Entre em contato com Ewerton Fiamoncini, engenheiro de software e desenvolvedor full-stack."
+    />
+    <link rel="canonical" href="https://ewefiamoncini.vercel.app/contato.html" />
+
+    <meta name="theme-color" content="#0f172a" />
+    <meta name="color-scheme" content="light dark" />
+    <link rel="manifest" href="manifest.webmanifest" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-title" content="Ewerton" />
+    <meta
+      name="apple-mobile-web-app-status-bar-style"
+      content="black-translucent"
+    />
+    <link rel="icon" href="css/img/favicon.ico" sizes="any" />
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="css/img/icons/favicon-32.png"
+    />
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="192x192"
+      href="css/img/icons/icon-192.png"
+    />
+    <link
+      rel="apple-touch-icon"
+      sizes="180x180"
+      href="css/img/icons/apple-touch-icon.png"
+    />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Contato | Ewerton Fiamoncini" />
+    <meta
+      property="og:description"
+      content="Preencha o formulário para falar com Ewerton Fiamoncini."
+    />
+    <meta
+      property="og:url"
+      content="https://ewefiamoncini.vercel.app/contato.html"
+    />
+    <meta
+      property="og:image"
+      content="https://ewefiamoncini.vercel.app/css/img/perfil.png"
+    />
+
+    <link rel="stylesheet" href="css/main.css" />
+    <script
+      src="https://kit.fontawesome.com/4de2ceb680.js"
+      crossorigin="anonymous"
+      defer
+    ></script>
+  </head>
+
+  <body>
+    <nav id="navbar" aria-label="Navegação principal">
+      <div class="logo">
+        <span>&lt;/&gt;</span> Ewerton <span>Fiamoncini</span>
+      </div>
+
+      <div class="progress-container" aria-hidden="true">
+        <div class="progress-bar" id="scrollBar"></div>
+      </div>
+
+      <button
+        id="menu-toggle"
+        type="button"
+        aria-label="Abrir menu"
+        aria-expanded="false"
+        aria-controls="nav-links"
+      >
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </button>
+
+      <ul id="nav-links">
+        <li><a href="index.html#home" title="Home" data-i18n="nav-home">Home</a></li>
+        <li><a href="index.html#sobre" title="About" data-i18n="nav-about">Sobre</a></li>
+        <li>
+          <a href="index.html#skills" title="Skills" data-i18n="nav-skills"
+            >Habilidades</a
+          >
+        </li>
+        <li>
+          <a href="index.html#projetos" title="Projects" data-i18n="nav-projects"
+            >Projetos</a
+          >
+        </li>
+        <li class="lang-dropdown" id="lang-dropdown">
+          <button
+            id="language-toggle"
+            type="button"
+            title="Language"
+            aria-haspopup="listbox"
+            aria-expanded="false"
+            aria-controls="lang-menu"
+            aria-label="Selecionar idioma"
+          >
+            <img
+              id="current-flag"
+              src="https://flagcdn.com/w40/br.png"
+              alt=""
+              width="20"
+              height="14"
+            />
+            <span id="current-lang">PT</span>
+            <i class="fa-solid fa-angle-down caret" aria-hidden="true"></i>
+          </button>
+
+          <ul id="lang-menu" role="listbox" aria-label="Idioma">
+            <li
+              role="option"
+              tabindex="0"
+              data-lang="pt"
+              data-flag="br"
+              data-code="PT"
+              lang="pt-BR"
+            >
+              <img
+                src="https://flagcdn.com/w40/br.png"
+                alt=""
+                width="20"
+                height="14"
+                loading="lazy"
+              />
+              Português
+            </li>
+            <li
+              role="option"
+              tabindex="0"
+              data-lang="en"
+              data-flag="us"
+              data-code="EN"
+              lang="en"
+            >
+              <img
+                src="https://flagcdn.com/w40/us.png"
+                alt=""
+                width="20"
+                height="14"
+                loading="lazy"
+              />
+              English
+            </li>
+            <li
+              role="option"
+              tabindex="0"
+              data-lang="es"
+              data-flag="es"
+              data-code="ES"
+              lang="es"
+            >
+              <img
+                src="https://flagcdn.com/w40/es.png"
+                alt=""
+                width="20"
+                height="14"
+                loading="lazy"
+              />
+              Español
+            </li>
+          </ul>
+        </li>
+        <li>
+          <button
+            id="dark-mode-toggle"
+            type="button"
+            title="Dark/Light Mode"
+            aria-label="Alternar modo escuro"
+          >
+            ☀️
+          </button>
+        </li>
+      </ul>
+    </nav>
+
+    <main id="conteudo">
+      <section id="contato" aria-labelledby="contato-titulo">
+        <h1 id="contato-titulo" data-i18n="contact-title">Entre em contato</h1>
+        <p class="contact-intro" data-i18n="contact-text">
+          Tem um projeto, uma oportunidade ou uma dúvida? Preencha o formulário
+          e respondo por e-mail.
+        </p>
+
+        <form
+          id="contact-form"
+          class="contact-form"
+          action="https://api.web3forms.com/submit"
+          method="POST"
+        >
+          <!-- Chave pública do Web3Forms: gere a sua em https://web3forms.com -->
+          <input type="hidden" name="access_key" value="SUA_CHAVE_WEB3FORMS" />
+          <!-- Campo isca contra spam: deve permanecer desmarcado -->
+          <input type="checkbox" name="botcheck" tabindex="-1" hidden />
+
+          <div class="form-field">
+            <label for="name" data-i18n="contact-name">Nome</label>
+            <input id="name" name="name" type="text" autocomplete="name" maxlength="100" required />
+          </div>
+          <div class="form-field">
+            <label for="email" data-i18n="contact-email">E-mail</label>
+            <input id="email" name="email" type="email" autocomplete="email" maxlength="254" required />
+          </div>
+          <div class="form-field">
+            <label for="subject" data-i18n="contact-subject">Assunto</label>
+            <input id="subject" name="subject" type="text" maxlength="150" required />
+          </div>
+          <div class="form-field">
+            <label for="message" data-i18n="contact-message">Mensagem</label>
+            <textarea id="message" name="message" rows="6" maxlength="5000" required></textarea>
+          </div>
+
+          <button type="submit" class="btn" data-i18n="contact-send">
+            Enviar mensagem
+          </button>
+          <p id="form-status" class="form-status" role="status"></p>
+        </form>
+
+        <a href="index.html" class="contact-back" data-i18n="contact-back"
+          >Voltar ao portfólio</a
+        >
+      </section>
+    </main>
+
+    <footer data-i18n="footer-text">
+      &copy; 2026 - Desenvolvido por <strong>Ewerton Fiamoncini Anssini</strong>
+    </footer>
+
+    <script type="module" src="js/contact.js"></script>
+    <script>
+      if ("serviceWorker" in navigator) {
+        window.addEventListener("load", () => {
+          navigator.serviceWorker.register("sw.js").catch(() => {});
+        });
+      }
+    </script>
+  </body>
+</html>
